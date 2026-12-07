@@ -1,0 +1,6 @@
+# PDF Studio for Windows 11
+Install 64-bit Python 3.12 from python.org (include Python launcher). Extract this ZIP, then double-click build_windows.bat. Internet is required for the first dependency installation. Open dist/PDFStudio/PDFStudio.exe; keep the entire PDFStudio folder together. No internet required for normal editing.
+
+To run source: py -3.12 -m venv .venv, then .venv\Scripts\activate, then python -m pip install -r requirements.txt, then python main.py (Command Prompt).
+
+Open or create a PDF. Use toolbar for navigation and saving, Edit for text and annotations, Pages for organizing, Export & Security for PNG and encrypted copies. Text replacement and annotations operate on all matching text on the current page. Replacement uses redaction and new text, not native paragraph reflow; long text may not fit and formatting may change. Use copies of important PDFs. Save As writes a separate copy; subsequent Save still targets the original open file. Printing prints the entire document. Signature insertion is an image, not a cryptographic signature. No OCR, undo, or advanced form editing. Windows UI and executable build have not been tested in this environment. PyMuPDF is AGPL/commercial dual licensed; review licensing before distributing, particularly proprietary software. Qt/PySide6 and PyInstaller have their own license terms.
